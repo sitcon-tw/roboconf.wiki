@@ -18,3 +18,5 @@ Roboconf 是一套專門為 SITCON 各活動籌備所開發的系統。
 - 議程管理：會議廳、活動、議程、時段可在 Django 後臺編輯、互相關聯
 - RESTful API: 顯示入選的議程、各時段活動資料、講者資料
 - OAuth Client: 透過 SITCON OAuth （行政系統）登入的使用者具有工作人員身份，自動加入具有評分權限的群組
+
+`camp` branch 維護夏令營專用行政系統，功能均已 backport 回 `master` ，但 `master` 的新功能沒有 backport 回 `camp` ，未來待處理。
